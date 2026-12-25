@@ -11,6 +11,14 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - `.package(url: "https://github.com/rule-codes/iso-11664-1", branch: "main")`
 - `.product(name: "ISO 11664-1", package: "iso-11664-1")`
 
+Module `Either` here has the same name as the one of pointfreeco/swift-prelude; to use both, write:
+
+`.product(name: "Either", package: "swift-prelude", moduleAliases: ["Either": "PointFreeEither"])`
+
+Module `Tagged` here has the same name as the one of pointfreeco/swift-tagged; to use both, write:
+
+`.product(name: "Tagged", package: "swift-tagged", moduleAliases: ["Tagged": "PointFreeTagged"])`
+
 ## Products
 
 - `ISO 11664-1` (library)
@@ -22,3 +30,11 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - tvOS 27
 - watchOS 27
 - visionOS 27
+
+## Interface
+
+### ISO_11664_1
+
+- `ISO.11664.1` (enum)
+- `ISO.11664.1.Observer` (struct)
+- `ISO.11664.1.Observer.Evaluation` (enum)
