@@ -1,10 +1,12 @@
 # iso-11664-1
 
+An independent implementation of ISO 11664-1. Not affiliated with, endorsed by or certified by ISO.
+
 Use this package when you need the CIE standard colorimetric observers of ISO/CIE 11664-1.
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
